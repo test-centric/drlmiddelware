@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="fb532317953044d1a97cecb7bba3bee2" Name="Diagram1" ZoomLevel="46" ShowGrid="true">
+        <EntityTypeShape EntityType="DRLNewModel.AuditCallActivity" Width="1.5" PointX="0.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditCustomerDocument" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditOrder" Width="1.5" PointX="4.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditRoute" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.CategoryMaster" Width="1.5" PointX="0.75" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.CategoryProduct" Width="1.5" PointX="11.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.CityMaster" Width="1.5" PointX="11.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.CustomerDocument" Width="1.5" PointX="4.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.CustomerProduct" Width="1.5" PointX="13.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.Gen_Log" Width="1.5" PointX="13.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.OrderDetail" Width="1.5" PointX="8.75" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.ProductAdditionalDocument" Width="1.5" PointX="5.25" PointY="1.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.ProductRoleLink" Width="1.5" PointX="15.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.RecordResourceType" Width="1.5" PointX="0.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.RouteStation" Width="1.5" PointX="4.75" PointY="17.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.ScheduleRoute" Width="1.5" PointX="17.75" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.StyleMaster" Width="1.5" PointX="19.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.SugarUpdated" Width="1.5" PointX="19.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.Supply_Chain" Width="1.5" PointX="6.75" PointY="19.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.UserCustomer" Width="1.5" PointX="17.75" PointY="19.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.UserMasterwithSugar" Width="1.5" PointX="21.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.UserOldSQLiteFile" Width="1.5" PointX="21.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.Vrip" Width="1.5" PointX="21.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.InvoiceDetail" Width="1.5" PointX="4.75" PointY="22.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.ZRT" Width="1.5" PointX="6.75" PointY="22.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DRLNewModel.AppVersion" Width="1.5" PointX="24.375" PointY="0.75" />
+        <EntityTypeShape EntityType="DRLNewModel.UserApplicationDetail" Width="1.5" PointX="24.375" PointY="3.75" />
+        <EntityTypeShape EntityType="DRLNewModel.Configuration" Width="1.5" PointX="18.375" PointY="22.75" />
+        <EntityTypeShape EntityType="DRLNewModel.StateMaster" Width="1.5" PointX="11.75" PointY="24.75" />
+        <EntityTypeShape EntityType="DRLNewModel.NoteMaster" Width="1.5" PointX="14.75" PointY="25.75" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditContact" Width="1.5" PointX="17.375" PointY="25.75" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditCustomer" Width="1.5" PointX="26.375" PointY="0.75" />
+        <EntityTypeShape EntityType="DRLNewModel.IPADSyncData" Width="1.5" PointX="3.375" PointY="26.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ContactMaster" Width="1.5" PointX="12.375" PointY="12.75" />
+        <EntityTypeShape EntityType="DRLNewModel.OrderMaster" Width="1.5" PointX="0.75" PointY="23.75" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditUserTax" Width="1.5" PointX="11.375" PointY="17.75" />
+        <EntityTypeShape EntityType="DRLNewModel.UserTaxStatement" Width="1.5" PointX="5.375" PointY="26.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ContactTypeMaster" Width="1.5" PointX="11.375" PointY="27.75" />
+        <!--<EntityTypeShape EntityType="DRLNewModel.Gen_Log05302015" Width="1.5" PointX="27.375" PointY="19.75" />-->
+        <EntityTypeShape EntityType="DRLNewModel.PositionMaster" Width="1.5" PointX="27.375" PointY="23.75" />
+        <EntityTypeShape EntityType="DRLNewModel.RankMaster" Width="1.5" PointX="27.375" PointY="27.75" />
+        <EntityTypeShape EntityType="DRLNewModel.Web_Users" Width="1.5" PointX="28.375" PointY="3.75" />
+        <EntityTypeShape EntityType="DRLNewModel.OrderHistoryEmail" Width="1.5" PointX="28.375" PointY="9.75" />
+        <EntityTypeShape EntityType="DRLNewModel.CustomerDistributor" Width="1.5" PointX="27.375" PointY="15.75" />
+        <EntityTypeShape EntityType="DRLNewModel.LnkPOPItem" Width="1.5" PointX="17.375" PointY="29.75" />
+        <EntityTypeShape EntityType="DRLNewModel.LnkRackItem" Width="1.5" PointX="29.375" PointY="13.75" />
+        <EntityTypeShape EntityType="DRLNewModel.BrandStyleMaster" Width="1.5" PointX="7.375" PointY="27" />
+        <AssociationConnector Association="DRLNewModel.FK_LnkPOPItems_BrandStyleMaster" />
+        <EntityTypeShape EntityType="DRLNewModel.ActionHistory" Width="1.5" PointX="20.375" PointY="19.75" />
+        <EntityTypeShape EntityType="DRLNewModel.RoleMaster" Width="1.5" PointX="22.375" PointY="17.75" />
+        <EntityTypeShape EntityType="DRLNewModel.RegionMaster" Width="1.5" PointX="16.375" PointY="0.75" />
+        <EntityTypeShape EntityType="DRLNewModel.SalesType" Width="1.5" PointX="26.375" PointY="19.75" />
+        <EntityTypeShape EntityType="DRLNewModel.Calendar" Width="1.5" PointX="30.375" PointY="0.75" />
+        <EntityTypeShape EntityType="DRLNewModel.vUserCustomer" Width="1.5" PointX="30.375" PointY="8.75" />
+        <EntityTypeShape EntityType="DRLNewModel.TobeCorrected" Width="1.5" PointX="9.375" PointY="30.75" />
+        <EntityTypeShape EntityType="DRLNewModel.TPTview" Width="1.5" PointX="11.375" PointY="30.75" />
+        <EntityTypeShape EntityType="DRLNewModel.UserCustomerList" Width="1.5" PointX="13.375" PointY="30.75" />
+        <EntityTypeShape EntityType="DRLNewModel.vNestedUserTerritoryId" Width="1.5" PointX="26.375" PointY="30.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ZRT1" Width="1.5" PointX="31.375" PointY="11.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ZRTU" Width="1.5" PointX="31.375" PointY="15.75" />
+        <EntityTypeShape EntityType="DRLNewModel.SquareConfiguration" Width="1.5" PointX="9.375" PointY="21.75" />
+        <EntityTypeShape EntityType="DRLNewModel.Favorite" Width="1.5" PointX="31.375" PointY="20.75" />
+        <EntityTypeShape EntityType="DRLNewModel.Promotion" Width="1.5" PointX="14.375" PointY="15.75" />
+        <EntityTypeShape EntityType="DRLNewModel.AccountClassificationTypeMaster" Width="1.5" PointX="21.375" PointY="26.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ContractProgram" Width="1.5" PointX="10.375" PointY="6.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ProductMaster" Width="1.5" PointX="3" PointY="1.625" />
+        <AssociationConnector Association="DRLNewModel.FK_ProductAdditionalDocument_ProductMaster" />
+        <AssociationConnector Association="DRLNewModel.FK_ProductMaster_RecordResourceType" />
+        <EntityTypeShape EntityType="DRLNewModel.CustomerActivityType" Width="1.5" PointX="16.375" PointY="16.75" />
+        <EntityTypeShape EntityType="DRLNewModel.UserActivityType" Width="1.5" PointX="19.375" PointY="30.75" />
+        <EntityTypeShape EntityType="DRLNewModel.RackCategoryDetail" Width="1.5" PointX="16.375" PointY="4.75" />
+        <EntityTypeShape EntityType="DRLNewModel.RackCategoryMaster" Width="1.5" PointX="18.375" PointY="7.75" />
+        <EntityTypeShape EntityType="DRLNewModel.SalesDocument" Width="1.5" PointX="24.375" PointY="22.75" />
+        <EntityTypeShape EntityType="DRLNewModel.RackImage" Width="1.5" PointX="24.375" PointY="8.75" />
+        <EntityTypeShape EntityType="DRLNewModel.CustomerMaster" Width="1.5" PointX="23.375" PointY="26.75" />
+        <EntityTypeShape EntityType="DRLNewModel.CallActivity" Width="1.5" PointX="29.375" PointY="24.75" />
+        <EntityTypeShape EntityType="DRLNewModel.UserMaster" Width="1.5" PointX="31.375" PointY="24.75" />
+        <EntityTypeShape EntityType="DRLNewModel.TerritoryMaster" Width="1.5" PointX="32.375" PointY="0.75" />
+        <EntityTypeShape EntityType="DRLNewModel.AVPMaster" Width="1.5" PointX="24.375" PointY="11.75" />
+        <EntityTypeShape EntityType="DRLNewModel.ZoneMaster" Width="1.5" PointX="14.375" PointY="21.75" />
+        <EntityTypeShape EntityType="DRLNewModel.BDMaster" Width="1.5" PointX="24.375" PointY="14.75" />
+        <EntityTypeShape EntityType="DRLNewModel.AuditLogin" Width="1.5" PointX="7.375" PointY="4.75" />
+        <EntityTypeShape EntityType="DRLNewModel.CorporateProgram" Width="1.5" PointX="33.375" PointY="5.75" />
+        <EntityTypeShape EntityType="DRLNewModel.Travel" Width="1.5" PointX="5.375" PointY="32.75" />
+        <EntityTypeShape EntityType="DRLNewModel.MapClassification" Width="1.5" PointX="0.75" PointY="14.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

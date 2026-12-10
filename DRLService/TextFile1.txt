@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <configSections>
+    <!-- For more information on Entity Framework configuration, visit http://go.microsoft.com/fwlink/?LinkID=237468 -->
+    <section name="entityFramework" type="System.Data.Entity.Internal.ConfigFile.EntityFrameworkSection, EntityFramework, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
+  </configSections>
+  <appSettings>
+    <add key="aspnet:UseTaskFriendlySynchronizationContext" value="true" />
+    <add key="trueresponse" value="true" />
+    <add key="falseresponse" value="false" />
+
+    <add key="ftppath" value="ftp://10.11.21.107/Content/" />
+    <add key="ftpusername" value="drl\softwebuser2" />
+    <add key="ftppassword" value="soft1436" />
+
+
+    <add key="SugarURL" value="http://192.168.22.212/rest/v10/" />
+    <!--<add key="sugarurl" value="http://192.168.3.146/drlrun/rest/v10/"/>-->
+    <add key="LoginMethod" value="oauth2/token" />
+    <add key="GetUsersZRTDetails" value="GetUsersZRTDetails" />
+    <add key="CorporatePrograms" value="CorporatePrograms" />
+    <add key="SugarOrders" value="Orders" />
+    <add key="GetUserDetail" value="Users" />
+    <add key="getAccountListwithRelatedData" value="getAccountListwithRelatedData" />
+    <add key="getRouteListswithRelatedData" value="getRouteListswithRelatedData" />
+    <add key="httppath" value="http://10.11.21.107:8090/Content/" />
+  </appSettings>
+  <system.net>
+    <mailSettings>
+      <smtp deliveryMethod="Network" from="samirashah17@gmail.com">
+        <network host="smtp.gmail.com" userName="samirashah17@gmail.com" password="123" port="587" enableSsl="true" />
+      </smtp>
+    </mailSettings>
+  </system.net>
+  <connectionStrings>
+
+    <add name="DRLRepubicTobaccoEntities" connectionString="metadata=res://*/Model.DRLRepublicTobacco.csdl|res://*/Model.DRLRepublicTobacco.ssdl|res://*/Model.DRLRepublicTobacco.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=192.168.22.101;initial catalog=DRLNew;user id=sa;password=SugarDev2015!!;MultipleActiveResultSets=True;App=EntityFramework;Connection Timeout=60000&quot;" providerName="System.Data.EntityClient" />
+    
+    <!--<add name="DRLRepubicTobaccoEntities" connectionString="metadata=res://*/Model.DRLRepublicTobacco.csdl|res://*/Model.DRLRepublicTobacco.ssdl|res://*/Model.DRLRepublicTobacco.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=192.168.3.41;initial catalog=DRLNew;user id=sa;password=Soft!MsS@L2008;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+    
+    <!--<add name="DRLRepubicTobaccoEntities" connectionString="metadata=res://*/Model.DRLRepublicTobacco.csdl|res://*/Model.DRLRepublicTobacco.ssdl|res://*/Model.DRLRepublicTobacco.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=192.168.22.101;initial catalog=DRLNew;user id=sa;password=SugarDev2015!!;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+    
+<!--<add name="DRLRepubicTobaccoEntities" connectionString="metadata=res://*/Model.DRLRepublicTobacco.csdl|res://*/Model.DRLRepublicTobacco.ssdl|res://*/Model.DRLRepublicTobacco.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.11.21.106;initial catalog=DRLNew;user id=sa;password=SugarDev2015!!;MultipleActiveResultSets=True;App=EntityFramework;Connection Timeout=60000&quot;" providerName="System.Data.EntityClient" />-->
+
+  </connectionStrings>
+  <system.web>
+    <webServices>
+      <protocols>
+        <add name="HttpGet" />
+        <add name="HttpPost" />
+      </protocols>
+    </webServices>
+
+    <compilation debug="true" targetFramework="4.5">
+      <assemblies>
+        <add assembly="System.Data.Entity, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+      </assemblies>
+    </compilation>
+    <httpRuntime targetFramework="4.5" maxQueryStringLength="2097151" maxUrlLength="2097151" maxRequestLength="2147483647" executionTimeout="3600" />
+
+  </system.web>
+  <system.serviceModel>
+
+    <standardEndpoints>
+      <!--<webHttpEndpoint>
+        <standardEndpoint crossDomainScriptAccessEnabled="true"
+                          automaticFormatSelectionEnabled="true"/>
+        
+        --><!--<standardEndpoint name="NewStandardEndpoint0" transferMode="Buffered"
+          defaultOutgoingResponseFormat="Json" automaticFormatSelectionEnabled="true"
+          crossDomainScriptAccessEnabled="true">
+          <readerQuotas maxDepth="2147483647" maxStringContentLength="2147483647"
+            maxArrayLength="2147483647" maxBytesPerRead="65536" />
+        </standardEndpoint>--><!--
+      </webHttpEndpoint>-->
+      <webHttpEndpoint>
+        <standardEndpoint crossDomainScriptAccessEnabled="false" ></standardEndpoint>
+      </webHttpEndpoint>
+      <webScriptEndpoint>
+        <standardEndpoint crossDomainScriptAccessEnabled="false" ></standardEndpoint>
+      </webScriptEndpoint>
+      
+    </standardEndpoints>
+
+    <bindings>
+      <basicHttpBinding>
+        <binding name="ServiceSoap" >
+          <security mode="Transport">
+            <transport clientCredentialType="None"  />
+          </security>
+        </binding>
+      </basicHttpBinding>
+      <webHttpBinding>
+        <binding name="BindingConfig" closeTimeout="10:10:00" openTimeout="10:10:00"
+          sendTimeout="10:10:00" hostNameComparisonMode="StrongWildcard"
+          maxBufferSize="2147483647" maxBufferPoolSize="2147483647" maxReceivedMessageSize="2147483647"
+          useDefaultWebProxy="false" crossDomainScriptAccessEnabled="false">
+          <!--<readerQuotas maxDepth="2147483647" maxStringContentLength="2147483647"
+            maxArrayLength="2147483647" maxBytesPerRead="2147483647" maxNameTableCharCount="2147483647" />
+          <security>
+            <transport clientCredentialType="Basic" proxyCredentialType="Basic" />
+          </security>-->
+          <!--below settings make your service HTTPS-->
+          <!--<security mode="Transport">
+            <transport clientCredentialType="Basic"  />
+          </security>-->
+
+          <!--below settings make your service HTTP-->
+          <security>
+            <transport clientCredentialType="Basic" proxyCredentialType="Basic"/>
+          </security>
+        </binding>
+      </webHttpBinding>
+    </bindings>
+    <services>
+      <service behaviorConfiguration="EmpServiceBehaviour" name="DRLService.DRLServiceAPI">
+        <endpoint behaviorConfiguration="REST" bindingConfiguration="BindingConfig" name="Ep1" contract="DRLService.IDRLServiceAPI"
+          address="" binding="webHttpBinding">
+          <!--address="mex" binding="mexHttpsBinding">-->
+          <identity>
+            <!--Local-->
+            <!--<dns value="http://localhost:64824/" />-->
+            <!--Staging-->
+            <!--<dns value="http://cdsdappservice.livedemowork.net/" />-->
+            <!--Live-->
+            <!--<dns value="http://cdsdappservice.splitcab.co.uk" />-->
+            <!--Live Https-->
+
+            <dns value="http://localhost:59598/" />
+          </identity>
+        </endpoint>
+        <host>
+          <baseAddresses>
+            <add baseAddress="http://localhost:59598/" />
+          </baseAddresses>
+        </host>
+        <endpoint address="mex" binding="mexHttpBinding" contract="IMetadataExchange" />
+        <!--<endpoint address="mex" binding="mexHttpsBinding" contract="IMetadataExchange" />-->
+      </service>
+    </services>
+    <!--<client>
+      <end
+    </client>-->
+    <behaviors>
+      <endpointBehaviors>
+        <behavior name="REST"  >
+          <webHttp />
+        </behavior>
+      </endpointBehaviors>
+      <serviceBehaviors>
+        <behavior name="EmpServiceBehaviour">
+          <!--below settings make your service HTTP-->
+          <serviceMetadata httpGetEnabled="true" httpsGetEnabled="false"  />
+          <!--below settings make your service HTTPS-->
+          <!--<serviceMetadata httpGetEnabled="false" httpsGetEnabled="true"  />-->
+          <dataContractSerializer maxItemsInObjectGraph="2147483647" />
+          <serviceDebug includeExceptionDetailInFaults="true" />
+        </behavior>
+      </serviceBehaviors>
+    </behaviors>
+    <protocolMapping>
+      <!--below settings make your service HTTPS-->
+      <!--<add binding="basicHttpBinding" scheme="http"  />-->
+      <!--below settings make your service HTTP-->
+      <add binding="basicHttpBinding" scheme="http" />
+    </protocolMapping>
+    <serviceHostingEnvironment aspNetCompatibilityEnabled="true" multipleSiteBindingsEnabled="true" minFreeMemoryPercentageToActivateService="0" />
+  </system.serviceModel>
+  <system.webServer>
+    <httpProtocol>
+      <customHeaders>
+        <add name="Access-Control-Allow-Origin" value="*" />
+        <add name="Access-Control-Allow-Methods" value="GET, POST" />
+        <add name="Access-Control-Allow-Headers" value="Content-Type, Accept" />
+        
+      </customHeaders>
+    </httpProtocol>
+    <httpCompression directory="%SystemDrive%\inetpub\temp\IIS Temporary Compressed Files" noCompressionForHttp10="false" noCompressionForProxies="false">
+      <scheme name="gzip" dll="%Windir%\system32\inetsrv\gzip.dll" />
+      <dynamicTypes>
+        <add mimeType="application/json" enabled="true" />
+        <add mimeType="application/json; charset=utf-8" enabled="true" />
+        <add mimeType="*/*" enabled="false" />
+      </dynamicTypes>
+      <staticTypes>
+        <add mimeType="application/json" enabled="true" />
+        <add mimeType="application/json; charset=utf-8" enabled="true" />
+        <add mimeType="*/*" enabled="false" />
+      </staticTypes>
+    </httpCompression>
+    <modules runAllManagedModulesForAllRequests="true" />
+    <directoryBrowse enabled="false" />
+    <security>
+      <requestFiltering>
+        <requestLimits maxAllowedContentLength="2147483648" />
+      </requestFiltering>
+    </security>
+    <staticContent>
+      <mimeMap fileExtension=".sqlite" mimeType="application/octet-stream" />
+      <mimeMap fileExtension=".svc" mimeType="application/octet-stream" />
+    </staticContent>
+    <handlers>
+      <add name="svc-integrated" path="*.svc" verb="*" type="System.ServiceModel.Activation.HttpHandler" resourceType="Unspecified" preCondition="integratedMode" />
+    </handlers>
+  </system.webServer>
+  <system.web.extensions>
+    <scripting>
+      <webServices>
+        <jsonSerialization maxJsonLength="50000000" />
+      </webServices>
+    </scripting>
+  </system.web.extensions>
+  <entityFramework>
+    <defaultConnectionFactory type="System.Data.Entity.Infrastructure.SqlConnectionFactory, EntityFramework" />
+  </entityFramework>
+  <runtime>
+    <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+      <dependentAssembly>
+        <assemblyIdentity name="nunit.framework" publicKeyToken="96d09a1eb7f44a77" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-2.6.4.14350" newVersion="2.6.4.14350" />
+      </dependentAssembly>
+    </assemblyBinding>
+  </runtime>
+  <system.data>
+    <DbProviderFactories>
+      <remove invariant="System.Data.SQLite" />
+      <add name="SQLite Data Provider" invariant="System.Data.SQLite" description=".NET Framework Data Provider for SQLite" type="System.Data.SQLite.SQLiteFactory, System.Data.SQLite" />
+    </DbProviderFactories>
+  </system.data>
+</configuration>

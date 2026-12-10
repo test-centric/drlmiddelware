@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CanNotSyncDocument" xml:space="preserve">
+    <value>Can't sync customer documents, please update app to latest version.</value>
+  </data>
+  <data name="ContactInfoRequired" xml:space="preserve">
+    <value>Please Provide Contact Information</value>
+  </data>
+  <data name="CustomerDataRequired" xml:space="preserve">
+    <value>Please Provide Customer Data</value>
+  </data>
+  <data name="CustomerDocumentNameIsRequired" xml:space="preserve">
+    <value>Please Provide Customer Document Name</value>
+  </data>
+  <data name="CustomerEmailIdsRequired" xml:space="preserve">
+    <value>Please Provide Customer Email Ids</value>
+  </data>
+  <data name="CustomerIDRequired" xml:space="preserve">
+    <value>Please Provide Customer ID</value>
+  </data>
+  <data name="CustomerInfoRequired" xml:space="preserve">
+    <value>Please Provide Customer Information</value>
+  </data>
+  <data name="CustomerNameIsRequired" xml:space="preserve">
+    <value>Please Provide Customer Name</value>
+  </data>
+  <data name="DeviceCallActivityIDRequired" xml:space="preserve">
+    <value>Please Provide Device Call Activity ID</value>
+  </data>
+  <data name="DistributorIdIsRequired" xml:space="preserve">
+    <value>Please Provider Distributor Id In case of Indirect Customer</value>
+  </data>
+  <data name="DocZIPFileEmpty" xml:space="preserve">
+    <value>Customers not found for this user.</value>
+  </data>
+  <data name="DocZIPFileNotPresent" xml:space="preserve">
+    <value>Customer Documents ZIP file is not created yet, you can download it later from "Settings" screen.</value>
+  </data>
+  <data name="PartialSRCDocZIPFileEmpty" xml:space="preserve">
+    <value>Partial SRC zip file not found for this user.</value>
+  </data>
+  <data name="PartialSRCDocZIPFileNotPresent" xml:space="preserve">
+    <value>Partial SRC ZIP file is not created yet, you can download it later from "Settings" screen.</value>
+  </data>
+  <data name="PartialSRCDocZIPFileSizeError" xml:space="preserve">
+    <value>Partial SRC ZIP file is greater than 50mb, you can download it later from "Settings" screen.</value>
+  </data>
+  <data name="ExceptionMessage" xml:space="preserve">
+    <value>Exception</value>
+  </data>
+  <data name="FileDoesNotExists" xml:space="preserve">
+    <value>File Does not Exists</value>
+  </data>
+  <data name="IndirectCustomerDistributorIDIsRequired" xml:space="preserve">
+    <value>in case of direct customer device distributor id not required</value>
+  </data>
+  <data name="InvalidCallActivityDate" xml:space="preserve">
+    <value>Invalid Call Activity Date</value>
+  </data>
+  <data name="InvalidCreateDate" xml:space="preserve">
+    <value>Please Enter Valid Create Date</value>
+  </data>
+  <data name="InvalidEndDate" xml:space="preserve">
+    <value>Please Provide Valid End Date</value>
+  </data>
+  <data name="InvalidOrderDate" xml:space="preserve">
+    <value>Please Provide Valid Order Date</value>
+  </data>
+  <data name="InvalidPreBookShipDate" xml:space="preserve">
+    <value>Invalid Pre Book Ship Date</value>
+  </data>
+  <data name="InvalidCreditCardTransactionDate" xml:space="preserve">
+    <value>Invalid Credit Card Transaction Date</value>
+  </data>
+  <data name="InvalidRoutePlanDate" xml:space="preserve">
+    <value>Please Enter Valid Plan Date</value>
+  </data>
+  <data name="InvalidStartDate" xml:space="preserve">
+    <value>Please Provide Valid Start Date</value>
+  </data>
+  <data name="InvalidUpdateDate" xml:space="preserve">
+    <value>Invalid Update Date</value>
+  </data>
+  <data name="NoBrandForThisCategory" xml:space="preserve">
+    <value>No Brand Exists For This Category</value>
+  </data>
+  <data name="NoStyleForThisBrand" xml:space="preserve">
+    <value>No Style Exists For This Brand</value>
+  </data>
+  <data name="NoSuchCategoryExists" xml:space="preserve">
+    <value>No Such Category Exists</value>
+  </data>
+  <data name="NoSuchUserNameExists" xml:space="preserve">
+    <value>No Such Username Exists</value>
+  </data>
+  <data name="OrderDataRequired" xml:space="preserve">
+    <value>Please Provide Order Data</value>
+  </data>
+  <data name="OrderWithSameIDAlreadyExists" xml:space="preserve">
+    <value>Order With Same Order Id already Exists</value>
+  </data>
+  <data name="PinRequired" xml:space="preserve">
+    <value>Please Provide PIN</value>
+  </data>
+  <data name="ProductIDRequired" xml:space="preserve">
+    <value>Please Provide ProductID</value>
+  </data>
+  <data name="RouteDataRequired" xml:space="preserve">
+    <value>Please Provide Route Data</value>
+  </data>
+  <data name="RouteEndDateGreaterThenStartDate" xml:space="preserve">
+    <value>Schedule End Date must greater or Equal to Start Date</value>
+  </data>
+  <data name="SQLiteFileNotPresent" xml:space="preserve">
+    <value>File not created yet, please try after some time or call Login Service manually</value>
+  </data>
+  <data name="UpdateDateShouldNotGreaterThanCurrentTime" xml:space="preserve">
+    <value>Update Date Should Not Greater Than Current UTC Time</value>
+  </data>
+  <data name="UserInActive" xml:space="preserve">
+    <value>User is Inactive</value>
+  </data>
+  <data name="UserNameAndPasswordRequired" xml:space="preserve">
+    <value>Please Provide UserName And PIN</value>
+  </data>
+  <data name="UserNamePasswordIncorrect" xml:space="preserve">
+    <value>Incorrect Username Or PIN</value>
+  </data>
+  <data name="UserNameRequired" xml:space="preserve">
+    <value>Please Provide UserName</value>
+  </data>
+  <data name="UserSyncFileDeleteRequired" xml:space="preserve">
+    <value>User sync file not deleted</value>
+  </data>
+  <data name="UserTaxStatementInfoRequired" xml:space="preserve">
+    <value>Please Provide User Tax Statement Information</value>
+  </data>
+  <data name="VersionNameRequired" xml:space="preserve">
+    <value>Please update build to latest version: {0}</value>
+  </data>
+  <data name="UserIdRequired" xml:space="preserve">
+    <value>Please Provide UserId</value>
+  </data>
+</root>

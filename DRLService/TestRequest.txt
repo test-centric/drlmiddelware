@@ -1,0 +1,698 @@
+﻿Content-Type - application/json
+    1) http://192.168.4.22:9022/DRLServiceAPI.svc/Login
+             { "username" : "smith", "pin" : "5b09821", "updatedate" : "01/08/2014 00:12:00" }
+
+	2)  http://192.168.4.22:9022/DRLServiceAPI.svc/ForgotPassword
+                {  "username" : "smith"}
+
+    3)  http://192.168.4.22:9022/DRLServiceAPI.svc/GetCategory
+                      {
+   "username" : "smith",
+   "pin" : "5b09821" ,
+    "updatedate" : "01/01/2014 00:00:00",
+    "categoryid" : 1
+}
+
+	4)   http://192.168.4.22:9022/DRLServiceAPI.svc/GetBrands
+						   {
+    "username" : "smith",
+    "pin" : "5b09821" ,
+     "updatedate" : "01/01/2014 00:00:00",
+     "brandid" : 1,
+      "categoryid" : 1
+ }
+
+
+
+
+   5)   http://192.168.4.22:9022/DRLServiceAPI.svc/GetStyles
+						  {
+                  "username" : "smith",
+                    "pin" : "5b09821" ,
+                   "updatedate" : "01/01/2015 00:00:00",
+	     "brandid" : 7,
+                  "styleid" : 14
+            }
+
+
+  6) http://192.168.4.22:9022/DRLServiceAPI.svc/GetProducts
+          {
+          "username" : "smith",
+          "pin" : "5b09821",
+          "pagesize" : 100,
+          "pageno" : 1,
+          "orderby" : "productidasc",
+           "productid" : 8,
+          "updatedate" : "01/01/2014 00:00:00"
+        }
+		
+		{
+          "username" : "smith",
+          "pin" : "5b09821",
+          "pagesize" : 100,
+          "pageno" : 1,
+          "orderby" : "productidasc"
+        }
+
+		{
+          "username" : "smith",
+          "pin" : "5b09821",
+          "pagesize" : 100,
+          "pageno" : 1,
+          "orderby" : "productidasc",
+		  "brandstyleid" : 8,
+	      "productid" : 8
+        }
+
+		{
+          "username" : "smith",
+          "pin" : "5b09821",
+          "pagesize" : 100,
+          "pageno" : 1,
+          "orderby" : "productidasc",
+          "brandstyleid" : 8
+    
+        }
+
+		 {
+          "username" : "smith",
+          "pin" : "5b09821",
+          "updatedate" : "01/09/2015 00:00:00"
+    
+        }
+
+		 {
+          "username" : "smith",
+          "pin" : "5b09821"
+    
+        }
+
+
+
+
+
+7)  http://192.168.4.22:9022/DRLServiceAPI.svc/GetProductDetails
+                  {
+          "username" : "smith",
+          "pin" : "576d163",
+          "productid" : 7
+        }
+
+
+
+	8)   http://192.168.4.22:9022/DRLServiceAPI.svc/SendProductEmails
+                {
+          "username" : "smith",
+          "pin" : "4d72d83",
+          "productid" : 7,
+          "customeremailids" : "samir.shah@softwebsolutions.com;"
+        }
+
+
+9)http://192.168.4.22:9022/DRLServiceAPI.svc/AddEditCustomer 
+--direct customer
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"customerdata":[{
+		"customername":"Test Customer Name3",
+		"accounttype":1,
+        "devicecustomerid":"B521",
+		"accountresponsibility":"test account responsbilobitl111",
+		"fax":"String content",
+		"phone":"String content",
+		"emailid":"B521@testcustomeemail.com",
+		"team":0,
+		"territoryid":1,
+		"broker":"test broker",
+		"AssociatedInternalSalesGuy":1
+		"Buyer":"String content",
+		"contactname":"String content",
+		"contactrole":"String content",
+		"contactemail":"String content",
+		"contactphone":"String content",
+		"storecount":2,
+		"supplychainid":1,
+		"managername":"String content",
+		"generalcomments":"String content",
+		"physicaladdress":"String content",
+		"physicaladdresscityid":1,
+		"physicaladdressstateid":1,
+		"physicaladdresszipcode":"String content",
+		"mailingaddress":"String content",
+		"mailingaddresscityid":1,
+		"mailingaddressstateid":1,
+		"mailingaddresszipcode":"String content",
+		"shippingaddress":"String content",
+		"shippingaddresscityid":1,
+		"shippingaddressstateid":1,
+		"shippingaddresszipcode":"String content",
+		"customerdocs":[{
+			"originalfilename":"http://122.182.14.123/DRLService/Content/Customer/images.jpg"
+		},{
+			"originalfilename":"http://122.182.14.123/DRLService/Content/Customer/imagesnew.jpg"
+		}],
+	}]
+}
+--indirect customer
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"customerdata":[{
+		"customername":"Test Customer Name3",
+		"accounttype":2,
+        "devicecustomerid":"B521",
+        "devicedistributorcustomerid" : "B511",
+		"accountresponsibility":"test account responsbilobitl111",		
+		"fax":"String content",
+		"phone":"String content",
+		"emailid":"B521@testcustomeemail.com",
+		"team":0,
+		"territoryid":1,
+		"broker":"test broker",
+		"contactname":"String content",
+		"contactrole":"String content",
+		"contactemail":"String content",
+		"contactphone":"String content",
+		"storecount":2,
+		"supplychainid":1,
+		"managername":"String content",
+		"generalcomments":"String content",
+		"physicaladdress":"String content",
+		"physicaladdresscityid":1,
+		"physicaladdressstateid":1,
+		"physicaladdresszipcode":"String content",
+		"mailingaddress":"String content",
+		"mailingaddresscityid":1,
+		"mailingaddressstateid":1,
+		"mailingaddresszipcode":"String content",
+		"shippingaddress":"String content",
+		"shippingaddresscityid":1,
+		"shippingaddressstateid":1,
+		"shippingaddresszipcode":"String content",
+		"customerdocs":[{
+			"originalfilename":"http://122.182.14.123/DRLService/Content/Customer/images.jpg"
+		},
+		{
+			"originalfilename":"http://122.182.14.123/DRLService/Content/Customer/imagesnew.jpg"
+		}],
+	}]
+}
+
+---
+
+{
+	"username":"smith",
+	"pin":"bfa99dd",
+	"customerdata":[{
+		"customername":"String content",
+		"accounttype":1,
+		"accountresponsibility":"String content",
+		"accountclassification":"String content",
+		"fax":"String content",
+		"phone":"String content",
+		"emailid":"String content",
+		"team":2147483647,
+		"territoryid":2,
+		"broker":"String content",
+		"associatedinternalsalesguy":9223372036854775807,
+		"buyer":"String content",
+		"contactname":"String content",
+		"contactrole":"String content",
+		"contactemail":"String content",
+		"contactphone":"String content",
+		"storecount":2147483647,
+		"supplychainid":9223372036854775807,
+		"managername":"String content",
+		"generalcomments":"String content",
+		"devicecustomerid":"String content",
+		"isexported":true,
+		"physicaladdress":"String content",
+		"physicaladdresscityid":2147483647,
+		"physicaladdressstateid":2147483647,
+		"physicaladdresszipcode":"String content",
+		"mailingaddress":"String content",
+		"mailingaddresscityid":2147483647,
+		"mailingaddressstateid":2147483647,
+		"mailingaddresszipcode":"String content",
+		"shippingaddress":"String content",
+		"shippingaddresscityid":2147483647,
+		"shippingaddressstateid":2147483647,
+		"shippingaddresszipcode":"String content",
+		"importedfrom":2147483647,
+		"createdby":1,
+		"customerdocs":[{
+			"customerdocumentid":9223372036854775807,
+			"customerid":9223372036854775807,
+			"originalfilename":"String content",
+			"customerdocumentname":"String content",
+			"importedfrom":1,
+			"isexported":true,
+			"filestream":"String content"
+		}],
+		"devicedistributorcustomerid":"String content"
+		
+	}]
+}
+
+
+
+10)http://192.168.4.22:9022/DRLServiceAPI.svc/GetCustomer
+{
+          "username" : "smith",
+          "pin" : "5b09821",
+   "pageno" : 1,
+   "pagesize" : 20,
+   "updatedate" : "01/15/2014 00:24:00",
+   "customerid" : 47
+        }
+
+11)http://192.168.4.22:9022/DRLServiceAPI.svc/AddCustomerDocument
+  {
+          "username" : "smith",
+          "pin" : "5b09821",
+   "customerid" : 1,
+  "customerdocs":[{
+			"customerdocumentname":"test1.pdf"
+		},{
+			"customerdocumentname":"test2.pdf"
+		}]
+          
+ }
+
+ 12)http://192.168.4.22:9025/DRLServiceAPI.svc/AddOrder
+  {
+	"username":"smith",
+	"pin":"5b09821",
+  "orderdata":[{
+      "customerid" : 0,
+      "customerdistributorid" : 0,
+      "deviceorderid" : "126",
+      "devicecustomerid" : "J0352",
+      "salestype" : 1,
+      "orderaddress" : "abc",
+      "ordercityid" : 1,
+      "orderzipcode" : "111",
+      "retailerlicense" : "111",
+      "retailersalestaxcertificate" : "111",
+      "republicsalesrepository" : "111",
+      "customstatement" : "111",
+      "customershippingcityid" : 111,
+      "customershippingzipcode" : "111",
+    "prebookshipdate" : "01/15/2015 00:00:00",
+    "customersignaturefileName" : "abc.jpg",
+    "customercomment" : "test comment BY Customer",
+    "emailrecipients" : "samir.shah@softwebsolutions.com",
+    "isoderconfirmed" : false,
+    "orderdetails" : [{
+			"productid":9,
+			"quantity":2,
+            "price":20.64
+    },{
+    		
+			"productid":10,
+			"quantity":2,
+            "price":20.64
+    }]   
+    
+  },
+              {
+      "customerid" : 0,
+      "customerdistributorid" : 0,
+      "deviceorderid" : "127",
+      "devicecustomerid" : "C0599",
+      "salestype" : 1,
+      "orderaddress" : "abc",
+      "ordercityid" : 1,
+      "orderzipcode" : "111",
+      "retailerlicense" : "111",
+      "retailersalestaxcertificate" : "111",
+      "republicsalesrepository" : "111",
+      "customstatement" : "111",
+      "customershippingcityid" : 111,
+      "customershippingzipcode" : "111",
+    "prebookshipdate" : "01/15/2015 00:00:00",
+    "customersignaturefileName" : "abc.jpg",
+    "customercomment" : "test comment BY Customer",
+    "emailrecipients" : "samir.shah@softwebsolutions.com",
+    "isoderconfirmed" : false,
+    "orderdetails" : [{
+			
+			"productid":9,
+			"quantity":2,
+            "price":20.64
+    },{
+    		
+			"productid":10,
+			"quantity":2,
+            "price":20.64
+    }]   
+    
+  }]
+}
+
+http://192.168.4.22:9025/DRLServiceAPI.svc/AddCallActivity
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"callactivitydata":[{
+     "callactivityid":9223372036854775807,
+		"devicecustomerid":"String content",
+		"activitytype":1,
+		"objective":"String content1",
+		"result":"String content2",
+		"comments":"String content3",
+		"importedfrom":3,
+		"calldate":"01/01/2002",
+		"isthisaccountfromyourlist":true,
+		"gratisproductused":"String content4",
+		"devicecallactivityid":"String content4",
+		"catsalessold":"String content5",
+		"amount":12678967.543233
+	}]
+}
+
+
+http://122.182.14.123/DRlService/DRLServiceAPI.svc/AddRoutes
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"routedata":[{
+      "devicerouteid" : "123",
+		"routename":"route1",
+		"userid":1,
+		"routedescription":"123",
+		"housenumber":"123",
+		"streetname":"123",
+		"cityid":2,
+		"zipcode":"zipcode",
+		"latitude":"53.33",
+		"longitude":"54.33",
+		"addressname":"address",
+		"routetype":"route type",
+        "planneddate":"02/27/2015",
+		"discription":"test description",
+		"customrdata":[1,3,4]
+	}],
+}
+
+
+http://192.168.4.22:5056/DRLServiceAPI.svc/AddEditCustomer
+{
+	"username":"smith",
+	"pin":"bfa99dd",
+	"customerdata":[{
+		"customername":"String content",
+		"accounttype":1,
+		"accountresponsibility":"String content",
+		"accountclassification":"String content",
+		"fax":"String content",
+		"phone":"String content",
+		"emailid":"device1224@device1234.com",
+		"team":2147483647,
+		"territoryid":2,
+		"broker":"String content",
+		"associatedinternalsalesguy":1,
+		"buyer":"String content",
+		"contactname":"String content",
+		"contactrole":"String content",
+		"contactemail":"String content",
+		"contactphone":"String content",
+		"storecount":1,
+		"supplychainid":1,
+		"managername":"String content",
+		"generalcomments":"String content",
+		"devicecustomerid":"String content123new4",
+		"isexported":true,
+		"physicaladdress":"String content",
+		"physicaladdresscityid":1,
+		"physicaladdresszipcode":"String content",
+		"mailingaddress":"String content",
+		"mailingaddresscityid":2,
+		"mailingaddresszipcode":"String content",
+		"shippingaddress":"String content",
+		"shippingaddresscityid":2,
+		"shippingaddresszipcode":"String content",
+		"customerdocs":[{
+		}],
+		"devicedistributorcustomerid":"String content"
+		
+	}]
+}
+-----------
+
+{
+	"username":"smith",
+	"pin":"bfa99dd",
+	"customerdata":[{
+		"customername":"String content",
+		"accounttype":2,
+		"accountresponsibility":"String content",
+		"accountclassification":"String content",
+		"fax":"String content",
+		"phone":"String content",
+		"emailid":"device122d4@device123454.com",
+		"team":2147483647,
+		"territoryid":2,
+		"broker":"String content",
+		"associatedinternalsalesguy":1,
+		"buyer":"String content",
+		"contactname":"String content",
+		"contactrole":"String content",
+		"contactemail":"String content",
+		"contactphone":"String content",
+		"storecount":1,
+		"supplychainid":1,
+		"managername":"String content",
+		"generalcomments":"String content",
+		"devicecustomerid":"String content123new4d",
+		"isexported":true,
+		"physicaladdress":"String content",
+		"physicaladdresscityid":1,
+		"physicaladdresszipcode":"String content",
+		"mailingaddress":"String content",
+		"mailingaddresscityid":2,
+		"mailingaddresszipcode":"String content",
+		"shippingaddress":"String content",
+		"shippingaddresscityid":2,
+		"shippingaddresszipcode":"String content",
+		"customerdocs":[{
+		}],
+		"devicedistributorcustomerid":"123"
+		
+	}]
+}
+
+
+------------------- Add Customer
+
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"customerdata":[{
+      	"devicecustomerid":"abc-123-xyz",
+		"customername":"Jignesh Thakkar",
+		"accounttype":1,
+		"accountresponsibility":"good account responsibility",
+		"accountclassification":"account classification",
+        "physicaladdress":"40 high street",
+		"physicaladdresscityid":1,
+		"physicaladdressstateid":1,
+		"physicaladdresszipcode":"gj2123",
+        "mailingaddress":"40 high street",
+		"mailingaddresscityid":1,
+		"mailingaddressstateid":1,
+		"mailingaddresszipcode":"gj2123",
+        "shippingaddress":"String content",
+		"shippingaddresscityid":1,
+		"shippingaddressstateid":1,
+		"shippingaddresszipcode":"gj2123",
+		"fax":"fax no",
+		"phone":"phone",
+		"emailid":"123@123.com",
+		"team":2,
+		"territoryid":2,
+		"broker":"broker",
+		"buyer":"buyer",
+		"contactname":"Jignesh Thakkar",
+		"contactrole":"role",
+		"contactemail":"email@email.com",
+		"contactphone":"contact Phone",
+		"storecount":2,
+        "supplychainids": ["1","2"],
+		"managername":"managername 123",
+		"generalcomments":"generalcomments",
+		"iscreatepermanent": false
+		
+	}]
+}
+
+
+------
+
+
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"customerdata":[{
+      	"devicecustomerid":"abc-123-xyz-indirect",
+		"customername":"Jignesh Thakkar Indirect",
+		"accounttype":1,
+		"accountresponsibility":"good account responsibility",
+		"accountclassification":"account classification",
+        "physicaladdress":"40 high street",
+		"physicaladdresscityid":1,
+		"physicaladdressstateid":1,
+		"physicaladdresszipcode":"gj2123",
+        "mailingaddress":"40 high street",
+		"mailingaddresscityid":1,
+		"mailingaddressstateid":1,
+		"mailingaddresszipcode":"gj2123",
+      "shippingaddress":"String content",
+		"shippingaddresscityid":1,
+		"shippingaddressstateid":1,
+		"shippingaddresszipcode":"gj2123",
+		"fax":"fax no",
+		"phone":"phone",
+		"emailid":"emailindirect@emailindirect.com",
+		"team":2,
+		"territoryid":2,
+		"broker":"broker",
+		"buyer":"buyer",
+		"contactname":"Jignesh Thakkar indirect",
+		"contactrole":"role",
+		"contactemail":"emailindirect@emailindirect.com",
+		"contactphone":"contact Phone",
+		"storecount":2,
+      "supplychainids": ["1","2"],
+		"managername":"managername 123",
+		"generalcomments":"generalcomments",
+        "devicedistributorcustomerid":"123",
+		"iscreatepermanent": true
+		
+	}]
+}
+
+
+--Add Order
+
+  {
+	"username":"smith",
+	"pin":"5b09821",
+  "orderdata":[{
+	"ordernumber": "12623-aa-GJ218",
+    "customername":"jignesh thakkar",
+    "deviceorderid" : "12623-aa-GJ218",
+    "devicecustomerid" : "J0352",
+    "salestype" : 1,
+    "orderaddress" : "orderaddress",
+    "ordercityid" : 1,
+    "orderzipcode" : "orderzipcode",
+    "orderstateid" : 2,
+    "sellerreptobaccopermitno" : "sellerreptobaccopermitno",
+    "statetobaccolicense" : "statetobaccolicense",
+    "sellername" : "sellername",
+    "retailerlicense" : "retailerlicense",
+    "retailersalestaxcertificate" : "retailersalestaxcertificate",
+    "republicsalesrepository" : "111",
+     "customstatement" : "111",
+     "customershippingcityid" : 3,
+     "customershippingstateid" : 3,
+     "customershippingzipcode" : "111",
+    "prebookshipdate" : "01/15/2015 00:00:00",
+    "customersignaturefileName" : "abc.jpg",
+    "customercomment" : "customercomment",
+    "emailrecipients" : "samir.shah@softwebsolutions.com",
+    "isoderconfirmed" : true,
+    "orderdetails" : [{
+			"productid":1031,
+			"quantity":2,
+            "price":20.67
+    },{
+    		
+			"productid":1032,
+			"quantity":3,
+            "price":20.78
+    }]   
+  },
+     {
+       "ordernumber": "127-abc-MH118",
+       "customername":"jignesh thakkar",
+      "deviceorderid" : "127-abc-MH118",
+      "devicecustomerid" : "C0599",
+      "salestype" : 1,
+      "orderaddress" : "orderaddress",
+      "ordercityid" : 1,
+	  "orderstateid" : 2,
+      "orderzipcode" : "111",
+    "statetobaccolicense" : "statetobaccolicense",
+    "sellername" : "sellername",
+      "retailerlicense" : "retailerlicense",
+      "retailersalestaxcertificate" : "retailersalestaxcertificate",
+      "republicsalesrepository" : "republicsalesrepository",
+      "customstatement" : "customstatement",
+      "customershippingcityid" : 1,
+       "customershippingstateid" : 2,
+      "customershippingzipcode" : "customershippingzipcode",
+    "prebookshipdate" : "01/15/2015 00:00:00",
+    "customersignaturefileName" : "abc.jpg",
+    "customercomment" : "customercomment",
+    "emailrecipients" : "samir.shah@softwebsolutions.com",
+    "isoderconfirmed" : false,
+       "sellerreptobaccopermitno" : "sellerreptobaccopermitno",
+    "orderdetails" : [{
+			
+			"productid":1031,
+			"quantity":2,
+            "price":20.88
+    },{
+    		
+			"productid":1032,
+			"quantity":5,
+            "price":20.89
+    }]   
+  }]
+}
+
+------Add Call Activity
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"callactivitydata":[{
+		"devicecustomerid":"abc-123-xyz",
+		"activitytype":"123",
+		"objective":"noble objective",
+		"result":"result",
+		"comments":"comments",
+		"calldate":"01/01/2002",
+		"isthisaccountfromyourlist":true,
+		"gratisproductused": ["1","2"],
+		"devicecallactivityid":"abc-123-xyz-callactivity",
+		"catsalessold":["1","2"],
+		"amount":1.23
+	}]
+}
+
+
+---Add Route
+{
+	"username":"smith",
+	"pin":"5b09821",
+	"routedata":[{
+      "devicerouteid" : "123",
+		"routename":"route1",
+		"userid":1,
+		"routedescription":"123",
+		"housenumber":"123",
+		"streetname":"123",
+		"cityid":2,
+		"zipcode":"zipcode",
+		"latitude":"53.33",
+		"longitude":"54.33",
+		"addressname":"address",
+		"routetype":"route type",
+        "planneddate":"02/27/2015",
+		"discription":"test description",
+		"customrdata":[1,3,4]
+	}],
+}
